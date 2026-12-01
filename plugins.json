@@ -132,5 +132,24 @@
     "internalName": "Xalaflix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Xalaflix.cs3",
     "name": "Xalaflix"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/frembed.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 42012,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Frembed",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Frembed.cs3",
+    "name": "Frembed"
   }
 ]
