@@ -113,5 +113,24 @@
     "internalName": "CpasMieux",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/CpasMieux.cs3",
     "name": "CpasMieux"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/xalaflix.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 44350,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Xalaflix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Xalaflix.cs3",
+    "name": "Xalaflix"
   }
 ]
