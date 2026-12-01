@@ -17,5 +17,101 @@
     "internalName": "Flemmix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Flemmix.cs3",
     "name": "Flemmix"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/frenchstream.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 41828,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "FrenchStream",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/FrenchStream.cs3",
+    "name": "FrenchStream"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/frenchmanga.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 40664,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "FrenchManga",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/FrenchManga.cs3",
+    "name": "French Manga"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/coflix.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 40757,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Coflix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Coflix.cs3",
+    "name": "Coflix"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/wooka.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 39552,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Wooka",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Wooka.cs3",
+    "name": "WookaFR"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/cpasmieux.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 41750,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "CpasMieux",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/CpasMieux.cs3",
+    "name": "CpasMieux"
   }
 ]
