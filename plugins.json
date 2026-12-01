@@ -1,0 +1,21 @@
+[
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/flemmix.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 43618,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "Flemmix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Flemmix.cs3",
+    "name": "Flemmix"
+  }
+]
