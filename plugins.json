@@ -1,6 +1,6 @@
 [
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/flemmix.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/flemmix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
     "fileSize": 43618,
@@ -13,16 +13,16 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Flemmix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Flemmix.cs3",
     "name": "Flemmix"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/frenchstream.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/frenchstream.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 41828,
+    "fileSize": 41829,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -32,13 +32,13 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "FrenchStream",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/FrenchStream.cs3",
     "name": "FrenchStream"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/frenchmanga.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/frenchmanga.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
     "fileSize": 40664,
@@ -52,16 +52,16 @@
       "Movie",
       "Anime"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "FrenchManga",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/FrenchManga.cs3",
     "name": "French Manga"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/coflix.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/coflix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 40757,
+    "fileSize": 42609,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -71,13 +71,13 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Coflix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Coflix.cs3",
     "name": "Coflix"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/wooka.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/wooka.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
     "fileSize": 39552,
@@ -90,16 +90,16 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Wooka",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Wooka.cs3",
     "name": "WookaFR"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/cpasmieux.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/cpasmieux.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 41750,
+    "fileSize": 41311,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -109,13 +109,13 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "CpasMieux",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/CpasMieux.cs3",
     "name": "CpasMieux"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/xalaflix.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/xalaflix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
     "fileSize": 44350,
@@ -128,16 +128,16 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Xalaflix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Xalaflix.cs3",
     "name": "Xalaflix"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/frembed.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/frembed.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 42012,
+    "fileSize": 47352,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -147,16 +147,16 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Frembed",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Frembed.cs3",
     "name": "Frembed"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/unjourunfilm.png",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/unjourunfilm.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 47248,
+    "fileSize": 47348,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -166,7 +166,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "UnJourUnFilm",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/UnJourUnFilm.cs3",
     "name": "1Jour1Film"
