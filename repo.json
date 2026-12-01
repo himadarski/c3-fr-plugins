@@ -1,7 +1,7 @@
 {
   "name": "French",
   "description": "CloudStream 3 French plugins",
-  "iconUrl": null,
+  "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icon.png",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/plugins.json"
