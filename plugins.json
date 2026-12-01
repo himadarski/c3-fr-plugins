@@ -151,5 +151,24 @@
     "internalName": "Frembed",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Frembed.cs3",
     "name": "Frembed"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/unjourunfilm.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 47248,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "UnJourUnFilm",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/UnJourUnFilm.cs3",
+    "name": "1Jour1Film"
   }
 ]
