@@ -249,25 +249,6 @@
     "name": "VoirAnime"
   },
   {
-    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/animesama.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 49669,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie"
-    ],
-    "version": 1,
-    "internalName": "AnimeSama",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/AnimeSama.cs3",
-    "name": "Anime-Sama"
-  },
-  {
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/kovdar.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
