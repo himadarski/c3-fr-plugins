@@ -194,7 +194,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/animesama.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 52259,
+    "fileSize": 55192,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -204,7 +204,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "AnimeSama",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/AnimeSama.cs3",
     "name": "Anime-Sama"
