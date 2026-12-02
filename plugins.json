@@ -383,25 +383,6 @@
     "name": "Webflix"
   },
   {
-    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/franime.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 56662,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie"
-    ],
-    "version": 3,
-    "internalName": "Franime",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Franime.cs3",
-    "name": "FRAnime"
-  },
-  {
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/purstream.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
