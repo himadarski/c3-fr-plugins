@@ -194,7 +194,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/noxpulse.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 45550,
+    "fileSize": 45941,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -205,7 +205,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "NoxPulse",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/NoxPulse.cs3",
     "name": "NoxPulse"
@@ -348,7 +348,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/zenix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 48386,
+    "fileSize": 48448,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -358,7 +358,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Zenix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Zenix.cs3",
     "name": "Zenix"
@@ -386,7 +386,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/franime.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 55876,
+    "fileSize": 55962,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -396,7 +396,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Franime",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Franime.cs3",
     "name": "FRAnime"
@@ -405,7 +405,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/purstream.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 41646,
+    "fileSize": 41682,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -415,7 +415,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Purstream",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Purstream.cs3",
     "name": "Purstream"
