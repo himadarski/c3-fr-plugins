@@ -189,24 +189,5 @@
     "internalName": "Movix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Movix.cs3",
     "name": "Movix"
-  },
-  {
-    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/animesama.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 55192,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie"
-    ],
-    "version": 5,
-    "internalName": "AnimeSama",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/AnimeSama.cs3",
-    "name": "Anime-Sama"
   }
 ]
