@@ -189,5 +189,254 @@
     "internalName": "Movix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Movix.cs3",
     "name": "Movix"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/icons/noxpulse.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 45550,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "NoxPulse",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/NoxPulse.cs3",
+    "name": "NoxPulse"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/vostfree.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 43188,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "Vostfree",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Vostfree.cs3",
+    "name": "Vostfree"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/voiranime.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 47396,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "VoirAnime",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/VoirAnime.cs3",
+    "name": "VoirAnime"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/animesama.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 49669,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "AnimeSama",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/AnimeSama.cs3",
+    "name": "Anime-Sama"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/kovdar.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 42308,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "Kovdar",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Kovdar.cs3",
+    "name": "Kovdar"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/wavewatch.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 52005,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "WaveWatch",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/WaveWatch.cs3",
+    "name": "WaveWatch"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/mugiwara.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 55443,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "Mugiwara",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Mugiwara.cs3",
+    "name": "Mugiwara-no Streaming"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/cinepulse.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 53311,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Cinepulse",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Cinepulse.cs3",
+    "name": "Cinepulse"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/dessinanime.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 48310,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Cartoon"
+    ],
+    "version": 1,
+    "internalName": "DessinAnime",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/DessinAnime.cs3",
+    "name": "DessinAnime"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/zenix.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 48386,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Zenix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Zenix.cs3",
+    "name": "Zenix"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/webflix.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 52283,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Webflix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Webflix.cs3",
+    "name": "Webflix"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/franime.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 55876,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "Franime",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Franime.cs3",
+    "name": "FRAnime"
+  },
+  {
+    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/purstream.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
+    "fileSize": 41646,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Purstream",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Purstream.cs3",
+    "name": "Purstream"
   }
 ]
