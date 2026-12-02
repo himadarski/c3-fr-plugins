@@ -345,25 +345,6 @@
     "name": "DessinAnime"
   },
   {
-    "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/zenix.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 48949,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 3,
-    "internalName": "Zenix",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Zenix.cs3",
-    "name": "Zenix"
-  },
-  {
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/webflix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
