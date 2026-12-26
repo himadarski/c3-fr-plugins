@@ -80,7 +80,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/wooka.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 39552,
+    "fileSize": 49195,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -90,7 +90,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Wooka",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Wooka.cs3",
     "name": "WookaFR"
@@ -118,7 +118,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/xalaflix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 44350,
+    "fileSize": 54114,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -128,7 +128,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Xalaflix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Xalaflix.cs3",
     "name": "Xalaflix"
@@ -137,7 +137,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/frembed.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 47352,
+    "fileSize": 50955,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -147,7 +147,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Frembed",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Frembed.cs3",
     "name": "Frembed"
@@ -156,7 +156,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/unjourunfilm.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 47348,
+    "fileSize": 48955,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -166,7 +166,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "UnJourUnFilm",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/UnJourUnFilm.cs3",
     "name": "1Jour1Film"
@@ -252,7 +252,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/kovdar.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 42308,
+    "fileSize": 42830,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -263,7 +263,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Kovdar",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Kovdar.cs3",
     "name": "Kovdar"
@@ -272,7 +272,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/wavewatch.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 52005,
+    "fileSize": 57524,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -282,7 +282,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "WaveWatch",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/WaveWatch.cs3",
     "name": "WaveWatch"
