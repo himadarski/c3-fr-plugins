@@ -175,7 +175,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/movix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 33770,
+    "fileSize": 64410,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -185,7 +185,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Movix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Movix.cs3",
     "name": "Movix"
@@ -291,7 +291,7 @@
     "iconUrl": "https://cdn.jsdelivr.net/gh/himadarski/c3-fr-plugins@main/icons/mugiwara.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-fr-plugins",
-    "fileSize": 55443,
+    "fileSize": 55629,
     "status": 1,
     "language": "fr",
     "authors": [
@@ -301,7 +301,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Mugiwara",
     "url": "https://raw.githubusercontent.com/himadarski/c3-fr-plugins/main/Mugiwara.cs3",
     "name": "Mugiwara-no Streaming"
